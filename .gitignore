@@ -1,0 +1,29 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training outputs and large external assets
+outputs/
+data/logs/
+data/pretrained/
+data/ddppo-models/
+data/wp_pred/
+data/scene_datasets/
+*.log
+*.ckpt
+*.pth
+*.pt
+*.safetensors
