@@ -36,10 +36,10 @@ GuardNav_v5_vlm/
 
 | Item | Requirement | Note |
 |---|---|---|
-| Conda env | `guardce` (from `environment.yaml`) | Python 3.6, habitat-sim 0.1.7, PyTorch, OpenAI CLIP |
-| habitat-lab | v0.1.7 checkout | `pip install -e` into the env |
+| Conda env | `guardce`  | Python 3.6, habitat-sim 0.1.7, PyTorch, OpenAI CLIP |
+| habitat-lab | v0.1.7 | `pip install -e` into the env |
 | CLIP weights | `~/.cache/clip/ViT-B-32.pt` (338 MB) | auto-downloaded on first run if missing |
-| GPU | CUDA GPU(s) | scripts default to `CUDA_VISIBLE_DEVICES=2,3` (train) / `2` (eval) |
+| GPU | CUDA GPU(s) | scripts default to `CUDA_VISIBLE_DEVICES= |
 
 Setup: create the env with `conda env create -f environment.yaml`,
 `pip install -e` the habitat-lab v0.1.7 checkout, and install the official
