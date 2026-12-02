@@ -1,4 +1,4 @@
-# GuardNav
+# GuardNav-VLN
 
 [Yukang Lou](https://orcid.org/0009-0005-7391-6356)<sup>1</sup> &nbsp;
 [Zilong Xiao](https://orcid.org/0009-0000-0896-366X)<sup>1</sup> &nbsp;
