@@ -87,7 +87,7 @@ Replace `<N>` with the checkpoint iteration used for evaluation. The full evalua
 All commands must be executed **from this folder** (relative `data/` paths).
 Override GPUs with `CUDA_VISIBLE_DEVICES=...` if needed.
 
-### Step 0 — smoke test (optional, ~minutes)
+### Step 0 — smoke test (optional,)
 
 Verifies CLIP text encoding + evidence wiring, finite loss:
 
@@ -98,7 +98,7 @@ bash scripts/smoke_train_vlm_50iter.sh
 ### Step 1 — training (fine-tune from v4)
 
 Warm-starts, trains to iter 27000 with
-2-GPU DDP, saves every 500 iters:
+8-GPU DDP, saves every 500 iters:
 
 ```bash
 bash scripts/finetune_v5_vlm.sh
@@ -106,16 +106,7 @@ bash scripts/finetune_v5_vlm.sh
 
 Skip this step if you only want to evaluate the existing checkpoints.
 
-### Step 2 — checkpoint triage
-
-Sweeps iters 24000 / 26000 / 27000 on a 300-episode val_unseen subset and
-prints a summary table:
-
-```bash
-bash scripts/eval_v5_triage.sh
-```
-
-### Step 3 — full 6-split evaluation
+### Step 2 — full 6-split evaluation
 
 Evaluates the chosen checkpoint on val_unseen + 3 PI splits + 2 R2RIE splits:
 
