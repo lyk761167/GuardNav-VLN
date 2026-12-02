@@ -79,9 +79,6 @@ Model weights are not included in this GitHub repository. Place the required che
 |---|---|
 | GuardNav v5 evaluation checkpoint | `data/logs/checkpoints/etp_guardnav_v5_vlm/ckpt.iter<N>.pth` |
 | GuardNav v4 warm-start checkpoint | `data/logs/checkpoints/etp_guardnav_v4_noleak/ckpt.iter22000.pth` |
-| ETPNav pretrained backbone | `data/pretrained/ETP/mlm.sap_r2r/ckpts/model_step_82500.pt` |
-| Depth encoder | `data/ddppo-models/gibson-2plus-resnet50.pth` |
-| Waypoint predictor (R2R) | `data/wp_pred/check_cwp_bestdist_hfov90` |
 
 Replace `<N>` with the checkpoint iteration used for evaluation. The full evaluation script selects it with `ITER=<N>`.
 
