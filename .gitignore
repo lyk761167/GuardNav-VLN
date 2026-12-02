@@ -15,13 +15,9 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Training outputs and large external assets
+# Training outputs and externally hosted data
+/data/
 outputs/
-data/logs/
-data/pretrained/
-data/ddppo-models/
-data/wp_pred/
-data/scene_datasets/
 *.log
 *.ckpt
 *.pth

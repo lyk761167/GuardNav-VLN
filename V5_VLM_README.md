@@ -17,8 +17,7 @@ GuardNav_v5_vlm/
 ├── src/adapter/                
 ├── habitat_extensions/         
 ├── bert_config/                
-├── environment.yaml            
-└── data/                       
+└── environment.yaml
 ```
 
 ## 2. Prerequisites
@@ -37,7 +36,9 @@ before running any script (scripts invoke `python` directly).
 
 ## 3. Data preparation (one-time)
 
+Download the data from [Hugging Face: SoundDiff-VLN](https://huggingface.co/lykhaixing/SoundDiff-VLN).
 
+The `data/` directory is excluded from this repository. Download and extract the data locally, then set `SRC` below to the location of your prepared data directory.
 
 ```bash
 cd GuardNav_v5_vlm

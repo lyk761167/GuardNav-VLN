@@ -1,4 +1,16 @@
-# GuardNav v5_vlm
+# GuardNav
+
+[Yukang Lou](https://orcid.org/0009-0005-7391-6356)<sup>1</sup> &nbsp;
+[Zilong Xiao](https://orcid.org/0009-0000-0896-366X)<sup>1</sup> &nbsp;
+[Zhen Cao](https://a4152684.github.io/)<sup>1</sup> &nbsp;
+[Hongjuan Zhang](https://jszy.whu.edu.cn/zhanghongjuan/zh_CN/index.htm)<sup>1,*</sup> &nbsp;
+[Zhen Dong](https://dongzhenwhu.github.io/index.htm)<sup>1</sup> &nbsp;
+[Bijun Li](https://jszy.whu.edu.cn/libijun/)<sup>1</sup>
+
+<sup>1</sup> State Key Laboratory of Information Engineering in Surveying, Mapping and Remote Sensing, Wuhan University, Hubei
+
+<sup>*</sup> Corresponding author.
+
 ## 1. Directory layout
 
 ```text
@@ -17,8 +29,7 @@ GuardNav_v5_vlm/
 ├── src/adapter/                
 ├── habitat_extensions/         
 ├── bert_config/                
-├── environment.yaml            
-└── data/                       
+└── environment.yaml
 ```
 
 ## 2. Prerequisites
@@ -37,7 +48,9 @@ before running any script (scripts invoke `python` directly).
 
 ## 3. Data preparation (one-time)
 
+Download the data from [Hugging Face: SoundDiff-VLN](https://huggingface.co/lykhaixing/SoundDiff-VLN).
 
+The `data/` directory is excluded from this repository. Download and extract the data locally, then set `SRC` below to the location of your prepared data directory.
 
 ```bash
 cd GuardNav_v5_vlm
@@ -131,3 +144,11 @@ Metrics reported: success (SR), spl, ndtw, sdtw (plus NE/OS in stats files).
   eval graph use real simulator coordinates instead of estimated ones.
 - Evidence extraction is oracle-free by design ; teacher/GT signals are used
   only inside training losses and metric computation.
+
+## Citing
+
+If you find GuardNav useful in your research or applications, please consider giving us a star 🌟 and citing our paper. Our paper has been accepted by **AAAI-27**.
+
+## Acknowledgement
+
+Our work is primarily based on the following codebases: [ETPNav](https://arxiv.org/abs/2304.03047), [BEVBert](https://arxiv.org/abs/2212.04385), and [I2EDL](https://arxiv.org/abs/2406.05080). We are sincerely grateful for their work.
