@@ -48,7 +48,7 @@ before running any script (scripts invoke `python` directly).
 
 ## 3. Data and model weight preparation (one-time)
 
-Data and model weights: [dataest](https://huggingface.co/lykhaixing/SoundDiff-VLN).
+Data: [dataest](https://huggingface.co/lykhaixing/SoundDiff-VLN).
 
 The `data/` directory is excluded from this repository. Download and extract the data locally, then set `SRC` below to the location of your prepared data directory.
 
