@@ -85,7 +85,7 @@ What each item is used for:
 
 ### Model weights
 
-For model weight downloads and checkpoint releases, visit the same [Hugging Face page](https://huggingface.co/lykhaixing/SoundDiff-VLN).
+For model weight downloads and checkpoint releases, visit the [weights](https://huggingface.co/lykhaixing/SoundDiff-VLN).
 
 Model weights are not included in this GitHub repository. Place the required checkpoints at the paths expected by the configurations and scripts:
 
