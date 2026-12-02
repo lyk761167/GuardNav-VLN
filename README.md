@@ -69,20 +69,6 @@ ln -s $SRC/connectivity_graphs.pkl     data/connectivity_graphs.pkl
 
 ```
 
-What each item is used for:
-
-| Path | Used by |
-|---|---|
-| `data/scene_datasets/mp3d/` | Habitat simulation (~42 GB) |
-| `data/datasets/R2R_VLNCE_v1-2_preprocessed_BERTidx/` | training + val_unseen episodes |
-| `data/datasets/R2R_VLNCE_v1-2_preprocessed/` | GT paths for NDTW/SDTW metrics |
-| `data/datasets/pi_r2rce_bertidx/` | PI-Ambiguous / PI-Conflict / PI-Infeasible eval |
-| `data/datasets/R2RIE_CE/` | direction-error / object-error eval |
-| `data/pretrained/ETP/.../model_step_82500.pt` | pretrained backbone |
-| `data/ddppo-models/` | depth encoder |
-| `data/wp_pred/check_cwp_bestdist_hfov90` | waypoint predictor (hardcoded in trainer) |
-| `data/connectivity_graphs.pkl` | navigation graphs |
-
 ### Model weights
 
 For model weight downloads and checkpoint releases, visit the [weights](https://huggingface.co/lykhaixing/SoundDiff-VLN).
