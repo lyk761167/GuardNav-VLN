@@ -48,7 +48,7 @@ before running any script (scripts invoke `python` directly).
 
 ## 3. Data and model weight preparation (one-time)
 
-Data: [dataest](https://huggingface.co/datasets/lykhaixing/GuardNav-VLN/upload/main).
+Data: [dataest](https://huggingface.co/datasets/lykhaixing/GuardNav-VLN).
 
 The `data/` directory is excluded from this repository. Download and extract the data locally, then set `SRC` below to the location of your prepared data directory.
 
@@ -71,7 +71,7 @@ ln -s $SRC/connectivity_graphs.pkl     data/connectivity_graphs.pkl
 
 ### Model weights
 
-For model weight downloads and checkpoint releases, visit the [weights](https://huggingface.co/datasets/lykhaixing/GuardNav-VLN/upload/main).
+For model weight downloads and checkpoint releases, visit the [weights](https://huggingface.co/datasets/lykhaixing/GuardNav-VLN).
 
 Model weights are not included in this GitHub repository. Place the required checkpoints at the paths expected by the configurations and scripts:
 
